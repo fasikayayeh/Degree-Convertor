@@ -1,0 +1,54 @@
+ <!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="degree.css">
+</head>
+<body>
+    <form class="">
+        <h1>Temprature conversion:</h1>
+        <input type="number" id="textbox" placeholder="0"><br>
+        <input type="radio" id="tofarhanite">
+        <label for="tofahrnite">celsious_fahrenite</label><br>
+
+        <input type="radio" id="tocelcious">
+        <label for="tocelcious">fahrenite_celsious</label><br>
+
+        <button type="button" onclick="convert()">submit</button>
+<p id="result"></p>
+    </form>
+    <script src="degree.js"></script>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Conversion</title>
+    <link rel="stylesheet" href="degree.css">
+</head>
+<body>
+    <div class="container">
+        <form>
+            <h1>Temperature Conversion</h1>
+            
+            <input type="number" id="textbox" placeholder="Enter value"><br><br>
+            
+            <input type="radio" name="conversion" id="tofahrenheit">
+            <label for="tofahrenheit">Celsius → Fahrenheit</label><br>
+            
+            <input type="radio" name="conversion" id="tocelsius">
+            <label for="tocelsius">Fahrenheit → Celsius</label><br><br>
+            
+            <button type="button" onclick="convert()">Submit</button>
+            
+            <p id="result"></p>
+        </form>
+    </div>
+
+    <script src="degree.js"></script>
+</body>
+</html>

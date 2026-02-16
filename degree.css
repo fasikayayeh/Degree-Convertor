@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(199, 209, 218);
+}
+
+h1 {
+    color: blue;
+}
+
+form {
+    width: 500px;
+    background-color: rgba(18, 21, 19, 0.069);
+    text-align: center;
+    margin: auto;
+    box-shadow: 5px 5px 15px rgba(43, 11, 11, 0.194);
+    padding: 25px;
+    margin-top: 10px;
+    background-color: rgb(15, 59, 97);
+}
+
+#textbox {
+    width: 50%;
+    text-align: center;
+    font-size: 25px;
+    border: none;
+    border-radius: 5px;
+}
+
+label {
+    font-size: 15px;
+    font-weight: bold;
+    border: none;
+}
+
+button {
+    margin-top: 20px;
+    background-color: red;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 5px;
+}
+
+button:hover {
+    background-color: rgb(233, 159, 159);
+}
+
+#result {
+    font-weight: bold;
+}
+
